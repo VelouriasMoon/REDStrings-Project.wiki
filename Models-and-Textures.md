@@ -1,5 +1,5 @@
 # Model Extraction
-Extracting models from Scarlet Nexus is a bit different from most unreal games, because of the devs tweaks to the engine they are a unique blend of 4.25 models and 4.25+ models. While the change better the models are just a simple bool it causes programs like umodel to throw errors.  
+Extracting models from Scarlet Nexus is a bit different from most unreal games, because of the devs tweaks to the engine they are a unique blend of 4.25 models and 4.25+ models. While the change in the models was just a simple bool it causes programs like umodel to throw errors.  
 So for extracting models we use [this custom build of umodel](https://www.gildor.org/smf/index.php/topic,7814.msg40548.html#msg40548). This comes with 2 build of umodel, one called V5 and one called Legacy, Legacy is the one you'll mainly want to use. V5 doesn't render or extract the "OUTLINE" material which is fine for people that just want to steal the models for something like vr chat or mmd, but when it comes to modding that mesh is VERY important. Without this mesh your model will have no outlines unless you make a new outline mesh.  
 
 ### Things to look out for while extracting models

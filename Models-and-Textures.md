@@ -3,7 +3,7 @@ Extracting models from Scarlet Nexus is a bit different from most unreal games, 
 So for extracting models we use [this custom build of umodel](https://www.gildor.org/smf/index.php/topic,7814.msg40548.html#msg40548). This comes with 2 build of umodel, one called V5 and one called Legacy, Legacy is the one you'll mainly want to use. V5 doesn't render or extract the "OUTLINE" material which is fine for people that just want to steal the models for something like vr chat or mmd, but when it comes to modding that mesh is VERY important. Without this mesh your model will have no outlines unless you make a new outline mesh.  
 
 ### Things to look out for while extracting models
-- umodel will ask for an encryption key you'll need to input this value: `0x48AE8311350417BDC50A440FCD0E98B2FA6BCEAE3EDA8D0E24881F205E6C4540`  
+- umodel will ask for an encryption key you'll need to provide the key found on the same thread as the custom umodel build.
 - If you have any mods in your `~mods` folder, remove them or it'll cause umodel to not read your models.  
 - When Exporting you'll want to export both PSK and glTF 2.0, I'll explain this later
 

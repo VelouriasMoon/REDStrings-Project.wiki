@@ -15,9 +15,12 @@ This guide will focus on using blender, at the time of writing this version 3.5.
 
 ### Importing
 For importing there's a few settings and tweaks and we'll want to do to some prep on the model.
-1. when importing the PSK turn off the "Scale Down" option
-2. Once the PSK is imported Rename the Armature and Skeleton, SM_X.ao and SM_X.ad so they're both called "Armature"
-3. After Importing the glTF model scale it up to 100
+1. when importing the PSK turn off the "Scale Down" option  
+![](https://i.imgur.com/UkbZMyx.png)  
+2. Once the PSK is imported Rename the Armature and Skeleton, SM_X.ao and SM_X.ad so they're both called "Armature"  
+![](https://i.imgur.com/Q0WY35B.png)  
+3. After Importing the glTF model scale it up to 100  
+![](https://i.imgur.com/x1H1uKm.png)
 
 From here you have 2 different ways of merging this into one
 #### Method one
